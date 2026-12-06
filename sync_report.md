@@ -1,4 +1,3 @@
-[2026-11-20 07:51] BNB Smart Chain Index: $570.85 USD
 [2026-11-20 20:52] BNB Smart Chain Index: $534.81 USD
 [2026-11-21 07:58] BNB Smart Chain Index: $524.12 USD
 [2026-11-21 19:54] BNB Smart Chain Index: $549.58 USD
@@ -27,3 +26,4 @@
 [2026-12-05 08:44] BNB Smart Chain Index: $446.3 USD
 [2026-12-05 21:03] BNB Smart Chain Index: $423.72 USD
 [2026-12-06 08:26] BNB Smart Chain Index: $437.66 USD
+[2026-12-06 21:07] BNB Smart Chain Index: $461.5 USD
